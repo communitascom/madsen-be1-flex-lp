@@ -27,7 +27,7 @@ a{color:inherit}a:hover{color:#8C2131}
 .in:focus{outline:none;border-color:#fff}
 .lab{display:flex;flex-direction:column;gap:4px;font:600 12px/1.2 'Barlow',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#a9a9a9}
 .mbar{display:none}
-@media (max-width:760px){.mosaic{grid-template-columns:1fr;grid-template-rows:none}.ma,.mb{grid-column:auto;grid-row:auto}.mbar{display:flex}.hide-m{display:none}}
+@media (max-width:760px){.mosaic{grid-template-columns:1fr;grid-template-rows:none}.ma,.mb{grid-column:auto;grid-row:auto}.mbar{display:flex}.hide-m{display:none !important}}
 </style>
 </head>
 <body>
@@ -36,16 +36,16 @@ a{color:inherit}a:hover{color:#8C2131}
 <header style="position: sticky; top: 0; z-index: 20; background: rgba(16,12,13,.72); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,.12)">
 <div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; min-height: 74px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px; color: #fff">
 <img src="assets/logo-madsen-white.png" alt="Madsen Controls &amp; Engineering" style="height: 34px; width: auto">
-<span style="width: 1px; height: 28px; background: rgba(255,255,255,.3)"></span>
-<img src="assets/logo-basler-white.png" alt="Basler Electric" style="height: 20px; width: auto">
+<span class="hide-m" style="width: 1px; height: 28px; background: rgba(255,255,255,.3)"></span>
+<img class="hide-m" src="assets/logo-basler-white.png" alt="Basler Electric" style="height: 20px; width: auto">
 <nav class="hide-m" style="display: flex; gap: 26px; margin-left: auto; font-size: 14px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase">
 <a href="#apps" style="text-decoration: none">Applications</a>
 <a href="#retrofit" style="text-decoration: none">Retrofit</a>
 <a href="#specs" style="text-decoration: none">Specs</a>
 <a href="#quote" style="text-decoration: none">Locations</a>
 </nav>
-<a href="#quote" aria-label="Version française" style="font-size: 13px; font-weight: 700; letter-spacing: .08em; text-decoration: none; color: #fff">EN <span style="color: rgba(255,255,255,.45)">| FR</span></a>
-<a class="btn" href="#quote" style="min-height: 42px">Request a quote</a>
+<a href="#quote" aria-label="Version française" style="margin-left: auto; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-decoration: none; color: #fff">EN <span style="color: rgba(255,255,255,.45)">| FR</span></a>
+<a class="btn hide-m" href="#quote" style="min-height: 42px">Request a quote</a>
 </div>
 </header>
 
