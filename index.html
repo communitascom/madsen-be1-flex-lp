@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BE1-FLEX · Madsen Controls &amp; Engineering (preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#141414}
+a{color:inherit}a:hover{color:#8C2131}
+.d{font-family:'Barlow Condensed','Arial Narrow',sans-serif}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;background:#8C2131;color:#fff;font:700 15px/1 'Barlow',sans-serif;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:background .2s}
+.btn:hover{background:#6E1826;color:#fff}
+.ghost{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border:1.5px solid currentColor;font:600 15px/1 'Barlow',sans-serif;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border-radius:2px}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.13)}}
+@keyframes prog{from{width:0}to{width:100%}}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq{display:flex;width:max-content;animation:mq 46s linear infinite}
+.tile{position:relative;overflow:hidden;border-radius:4px;min-height:280px;display:flex;align-items:flex-end;color:#fff;text-decoration:none}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.tile:hover img{transform:scale(1.05)}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:320px 320px;gap:14px}
+.ma{grid-column:1/3}.mb{grid-row:1/3;grid-column:3}
+.in{width:100%;box-sizing:border-box;height:46px;border:0;border-bottom:1.5px solid #4a4a4a;background:transparent;color:#fff;font:500 16px 'Barlow',sans-serif;padding:0 2px}
+.in:focus{outline:none;border-color:#fff}
+.lab{display:flex;flex-direction:column;gap:4px;font:600 12px/1.2 'Barlow',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#a9a9a9}
+.mbar{display:none}
+@media (max-width:760px){.mosaic{grid-template-columns:1fr;grid-template-rows:none}.ma,.mb{grid-column:auto;grid-row:auto}.mbar{display:flex}.hide-m{display:none}}
+</style>
+</head>
+<body>
+<div style="font-family: Barlow, Helvetica, Arial, sans-serif; color: #141414; background: #F4F2EF; width: 100%; overflow-x: hidden">
+
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(16,12,13,.72); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,.12)">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; min-height: 74px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px; color: #fff">
+<img src="assets/logo-madsen-white.png" alt="Madsen Controls &amp; Engineering" style="height: 34px; width: auto">
+<span style="width: 1px; height: 28px; background: rgba(255,255,255,.3)"></span>
+<img src="assets/logo-basler-white.png" alt="Basler Electric" style="height: 20px; width: auto">
+<nav class="hide-m" style="display: flex; gap: 26px; margin-left: auto; font-size: 14px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase">
+<a href="#apps" style="text-decoration: none">Applications</a>
+<a href="#retrofit" style="text-decoration: none">Retrofit</a>
+<a href="#specs" style="text-decoration: none">Specs</a>
+<a href="#quote" style="text-decoration: none">Locations</a>
+</nav>
+<a href="#quote" aria-label="Version française" style="font-size: 13px; font-weight: 700; letter-spacing: .08em; text-decoration: none; color: #fff">EN <span style="color: rgba(255,255,255,.45)">| FR</span></a>
+<a class="btn" href="#quote" style="min-height: 42px">Request a quote</a>
+</div>
+</header>
+
+<section style="position: relative; background: #140d0f; color: #fff; margin-top: -75px; padding-top: 75px">
+<div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden">
+<img class="bgs" src="assets/bg-hydro.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; transition: opacity 1.4s ease; animation: kb 14s ease-in-out infinite alternate">
+<img class="bgs" src="assets/bg-generation.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.4s ease; animation: kb 14s ease-in-out infinite alternate">
+<img class="bgs" src="assets/bg-utility.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.4s ease; animation: kb 14s ease-in-out infinite alternate">
+<img class="bgs" src="assets/bg-industry.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.4s ease; animation: kb 14s ease-in-out infinite alternate">
+
+<div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(18,10,12,.92) 0%, rgba(18,10,12,.7) 38%, rgba(18,10,12,.18) 72%, rgba(18,10,12,.05) 100%)"></div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 200px; background: linear-gradient(0deg, rgba(18,10,12,.85), rgba(18,10,12,0))"></div>
+</div>
+<div style="position: relative; max-width: 1280px; margin: 0 auto; padding: 96px 32px 0; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-end; min-height: 640px; box-sizing: border-box">
+<div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 26px; padding-bottom: 40px">
+<div style="display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #e7d9db">
+<span style="width: 36px; height: 2px; background: #C2364B"></span>Basler BE1-FLEX · Authorized distributor
+</div>
+<h1 class="d" style="margin: 0; font-weight: 800; font-size: clamp(64px, 8vw, 104px); line-height: .9; letter-spacing: -.01em; text-transform: uppercase">One relay.</h1>
+<div style="position: relative; height: 70px">
+<p class="d rl" style="position: absolute; left: 0; top: 0; margin: 0; font-style: italic; font-weight: 700; font-size: clamp(26px, 3.6vw, 50px); line-height: 1.1; color: #fff; opacity: 1; transform: translateY(0px); transition: opacity .7s ease, transform .7s ease; white-space: nowrap">Keeps the turbine on the grid.</p>
+<p class="d rl" style="position: absolute; left: 0; top: 0; margin: 0; font-style: italic; font-weight: 700; font-size: clamp(26px, 3.6vw, 50px); line-height: 1.1; color: #fff; opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; white-space: nowrap">Protects every generator.</p>
+<p class="d rl" style="position: absolute; left: 0; top: 0; margin: 0; font-style: italic; font-weight: 700; font-size: clamp(26px, 3.6vw, 50px); line-height: 1.1; color: #fff; opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; white-space: nowrap">Holds the grid steady.</p>
+<p class="d rl" style="position: absolute; left: 0; top: 0; margin: 0; font-style: italic; font-weight: 700; font-size: clamp(26px, 3.6vw, 50px); line-height: 1.1; color: #fff; opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; white-space: nowrap">Keeps the line running.</p>
+
+</div>
+<p style="margin: 0; max-width: 500px; font-size: 19px; line-height: 1.55; color: #ddd3d4">Every application. A protection, automation and control system you configure for the job, instead of waiting for a custom build.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a class="btn" href="#quote">Request a quote <span aria-hidden="true">→</span></a>
+<a class="ghost" href="#apps" style="color: #fff">See where it works</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; padding-top: 34px">
+<button type="button" class="st" data-i="0" style="flex: 1 1 120px; min-height: 48px; background: none; border: 0; padding: 0; text-align: left; color: #ffffff; cursor: pointer; font: 600 13px/1.2 Barlow, sans-serif; letter-spacing: .1em; text-transform: uppercase"><span class="pt" style="display: block; position: relative; height: 2px; background: rgba(255,255,255,.22); margin-bottom: 12px"></span>01 · Hydro</button>
+<button type="button" class="st" data-i="1" style="flex: 1 1 120px; min-height: 48px; background: none; border: 0; padding: 0; text-align: left; color: rgba(255,255,255,.6); cursor: pointer; font: 600 13px/1.2 Barlow, sans-serif; letter-spacing: .1em; text-transform: uppercase"><span class="pt" style="display: block; position: relative; height: 2px; background: rgba(255,255,255,.22); margin-bottom: 12px"></span>02 · Generation</button>
+<button type="button" class="st" data-i="2" style="flex: 1 1 120px; min-height: 48px; background: none; border: 0; padding: 0; text-align: left; color: rgba(255,255,255,.6); cursor: pointer; font: 600 13px/1.2 Barlow, sans-serif; letter-spacing: .1em; text-transform: uppercase"><span class="pt" style="display: block; position: relative; height: 2px; background: rgba(255,255,255,.22); margin-bottom: 12px"></span>03 · Utility</button>
+<button type="button" class="st" data-i="3" style="flex: 1 1 120px; min-height: 48px; background: none; border: 0; padding: 0; text-align: left; color: rgba(255,255,255,.6); cursor: pointer; font: 600 13px/1.2 Barlow, sans-serif; letter-spacing: .1em; text-transform: uppercase"><span class="pt" style="display: block; position: relative; height: 2px; background: rgba(255,255,255,.22); margin-bottom: 12px"></span>04 · Industry</button>
+
+</div>
+</div>
+<div style="flex: 0 1 430px; display: flex; justify-content: center; position: relative; z-index: 3; margin-bottom: -48px; align-self: center; padding-top: 20px">
+<img src="assets/be1flex-angulo.png" alt="Basler BE1-FLEX relay" style="width: 100%; max-width: 440px; height: auto; filter: drop-shadow(0 40px 50px rgba(0,0,0,.55))">
+</div>
+</div>
+</section>
+
+<section style="padding: 100px 0 90px; background: #F4F2EF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+<div style="flex: 1 1 620px; display: flex; flex-direction: column; gap: 28px">
+<p class="d" style="margin: 0; font-size: 50px; line-height: 1.02; font-weight: 700; text-transform: uppercase">Stop waiting for a custom relay. <span style="color: #8C2131">Configure the one you need.</span></p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #4a4a4a; max-width: 640px">The BE1-FLEX is built on one consolidated hardware platform. Turn on the protection and control functions your application calls for, leave the rest off, and add more later without pulling it from the panel.</p>
+</div>
+<div style="flex: 0 1 300px; display: flex; flex-direction: column; gap: 22px; padding-top: 10px">
+<div style="border-left: 2px solid #8C2131; padding-left: 18px"><div class="d" style="font-size: 34px; font-weight: 800; line-height: 1">1 platform</div><div style="font-size: 15px; color: #5a5a5a; padding-top: 4px">for generator, motor, feeder and intertie protection</div></div>
+<div style="border-left: 2px solid #8C2131; padding-left: 18px"><div class="d" style="font-size: 34px; font-weight: 800; line-height: 1">Field-upgradable</div><div style="font-size: 15px; color: #5a5a5a; padding-top: 4px">functions and firmware, in place</div></div>
+<div style="border-left: 2px solid #8C2131; padding-left: 18px"><div class="d" style="font-size: 34px; font-weight: 800; line-height: 1">Retrofit-ready</div><div style="font-size: 15px; color: #5a5a5a; padding-top: 4px">mounts in existing Multilin and GE cutouts</div></div>
+</div>
+</div>
+</section>
+
+<section style="background: #fff; padding: 100px 0">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; gap: 64px; align-items: stretch">
+<div style="flex: 1 1 420px; position: relative; min-height: 600px; border-radius: 4px; overflow: hidden; background: radial-gradient(circle at 50% 42%, #4a1a22 0%, #1c1214 55%, #120d0e 100%); display: flex; align-items: center; justify-content: center; padding: 40px 0 120px">
+<div style="position: relative; width: 300px; max-width: 62%">
+<img src="assets/be1flex-frente.png" alt="BE1-FLEX front panel with touchscreen" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 30px 40px rgba(0,0,0,.6))">
+<div style="position: absolute; left: 30%; top: 26%; width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 6px rgba(255,255,255,.25)"></div>
+<div style="position: absolute; right: 72%; top: calc(26% + 4px); width: 60px; height: 1px; background: rgba(255,255,255,.6)"></div>
+<div style="position: absolute; right: calc(72% + 68px); top: calc(26% - 16px); width: 110px; color: #fff; font-size: 13px; line-height: 1.3; text-align: right"><b>Touchscreen HMI</b><br><span style="color: #cdbfc1">set up by application</span></div>
+<div style="position: absolute; left: 66%; top: 58%; width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 6px rgba(255,255,255,.25)"></div>
+<div style="position: absolute; left: calc(66% + 10px); top: calc(58% + 4px); width: 80px; height: 1px; background: rgba(255,255,255,.6)"></div>
+<div style="position: absolute; left: calc(66% + 98px); top: calc(58% - 16px); width: 120px; color: #fff; font-size: 13px; line-height: 1.3"><b>Pinch-to-zoom</b><br><span style="color: #cdbfc1">logic on the HMI</span></div>
+<div style="position: absolute; left: 82%; top: 87%; width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 6px rgba(255,255,255,.25)"></div>
+<div style="position: absolute; left: calc(82% + 10px); top: calc(87% + 4px); width: 36px; height: 1px; background: rgba(255,255,255,.6)"></div>
+<div style="position: absolute; left: calc(82% + 54px); top: calc(87% - 16px); width: 110px; color: #fff; font-size: 13px; line-height: 1.3"><b>Status &amp; trip</b><br><span style="color: #cdbfc1">at a glance</span></div>
+</div>
+<div style="position: absolute; left: 0; bottom: 0; background: #8C2131; color: #fff; padding: 22px 26px; max-width: 280px">
+<div class="d" style="font-size: 26px; font-weight: 700; line-height: 1.05; text-transform: uppercase">Hundreds of devices. One platform to learn.</div>
+</div>
+</div>
+<div style="flex: 1 1 520px; display: flex; flex-direction: column">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #8C2131; padding-bottom: 14px">Why the BE1-FLEX</div>
+<h2 class="d" style="margin: 0 0 22px; font-size: 54px; line-height: .98; font-weight: 800; text-transform: uppercase">Built for today.<br>Ready for what's next.</h2>
+<div style="display: flex; gap: 22px; align-items: baseline; padding: 18px 0; border-top: 1px solid #e2ded8"><span class="d" style="font-size: 22px; font-weight: 700; color: #8C2131; min-width: 34px">01</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 700">One relay model across the plant</span><span style="font-size: 15px; line-height: 1.5; color: #5a5a5a">Configurable for almost any power system application.</span></div></div>
+<div style="display: flex; gap: 22px; align-items: baseline; padding: 18px 0; border-top: 1px solid #e2ded8"><span class="d" style="font-size: 22px; font-weight: 700; color: #8C2131; min-width: 34px">02</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 700">Fewer spares, less training</span><span style="font-size: 15px; line-height: 1.5; color: #5a5a5a">Consolidates hundreds of device designs into one platform.</span></div></div>
+<div style="display: flex; gap: 22px; align-items: baseline; padding: 18px 0; border-top: 1px solid #e2ded8"><span class="d" style="font-size: 22px; font-weight: 700; color: #8C2131; min-width: 34px">03</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 700">Shorter lead time</span><span style="font-size: 15px; line-height: 1.5; color: #5a5a5a">Consolidated builds ship faster than custom relays.</span></div></div>
+<div style="display: flex; gap: 22px; align-items: baseline; padding: 18px 0; border-top: 1px solid #e2ded8"><span class="d" style="font-size: 22px; font-weight: 700; color: #8C2131; min-width: 34px">04</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 700">Upgrade in place</span><span style="font-size: 15px; line-height: 1.5; color: #5a5a5a">Add functions and update firmware without removing it from the panel.</span></div></div>
+<div style="display: flex; gap: 22px; align-items: baseline; padding: 18px 0; border-top: 1px solid #e2ded8"><span class="d" style="font-size: 22px; font-weight: 700; color: #8C2131; min-width: 34px">05</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 700">An HMI operators can read</span><span style="font-size: 15px; line-height: 1.5; color: #5a5a5a">Large touchscreen that shows only what the application needs.</span></div></div>
+<div style="display: flex; gap: 22px; align-items: baseline; padding: 18px 0; border-top: 1px solid #e2ded8"><span class="d" style="font-size: 22px; font-weight: 700; color: #8C2131; min-width: 34px">06</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 700">Faster fault analysis</span><span style="font-size: 15px; line-height: 1.5; color: #5a5a5a">Automatic event reports and security logs.</span></div></div>
+
+<a class="btn" href="#quote" style="align-self: flex-start; margin-top: 22px">Request a quote <span aria-hidden="true">→</span></a>
+</div>
+</div>
+</section>
+
+<section id="apps" style="background: #141414; color: #fff; padding: 100px 0 0">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; padding-bottom: 40px">
+<div>
+<div style="font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #d0707e; padding-bottom: 14px">Where it works</div>
+<h2 class="d" style="margin: 0; font-size: 64px; line-height: .95; font-weight: 800; text-transform: uppercase">Built for the systems<br>you already run.</h2>
+</div>
+<p style="margin: 0; max-width: 380px; font-size: 17px; line-height: 1.6; color: #bdbdbd">From the powerhouse to the plant floor, the same relay, set up for the job in front of it.</p>
+</div>
+<div class="mosaic">
+<a class="tile ma" href="#quote"><img src="assets/bg-hydro.jpg" alt="Hydroelectric dam spillway"><div style="position: relative; width: 100%; padding: 30px; background: linear-gradient(0deg, rgba(0,0,0,.78), rgba(0,0,0,0)); display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap"><div><div style="font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #f0c7cd">Hydro</div><div class="d" style="font-size: 40px; font-weight: 700; line-height: 1; text-transform: uppercase">Keep the turbine on the grid.</div></div><span style="font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase">Quote for hydro →</span></div></a>
+<a class="tile mb" href="#quote"><img src="assets/app-industry.jpg" alt="Industrial plant at sunset"><div style="position: relative; width: 100%; padding: 30px; background: linear-gradient(0deg, rgba(0,0,0,.82), rgba(0,0,0,0))"><div style="font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #f0c7cd">Industry</div><div class="d" style="font-size: 40px; font-weight: 700; line-height: 1; text-transform: uppercase; padding: 4px 0 12px">Keep the line running.</div><span style="font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase">Quote for industry →</span></div></a>
+<a class="tile" href="#quote"><img src="assets/bg-utility.jpg" alt="City power grid at night"><div style="position: relative; width: 100%; padding: 26px; background: linear-gradient(0deg, rgba(0,0,0,.82), rgba(0,0,0,0))"><div style="font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #f0c7cd">Utility</div><div class="d" style="font-size: 32px; font-weight: 700; line-height: 1; text-transform: uppercase; padding: 4px 0 10px">Hold the grid steady.</div><span style="font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase">Quote for utility →</span></div></a>
+<a class="tile" href="#quote"><img src="assets/bg-generation.jpg" alt="Generator hall"><div style="position: relative; width: 100%; padding: 26px; background: linear-gradient(0deg, rgba(0,0,0,.82), rgba(0,0,0,0))"><div style="font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #f0c7cd">Generation</div><div class="d" style="font-size: 32px; font-weight: 700; line-height: 1; text-transform: uppercase; padding: 4px 0 10px">Protect every generator.</div><span style="font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase">Quote for generation →</span></div></a>
+</div>
+<p style="margin: 0; padding: 28px 0 0; font-size: 15px; color: #9a9a9a">Trusted at hydro plants across Canada: <span style="color: #fff">[list of Madsen hydro sites]</span></p>
+</div>
+<div aria-hidden="true" style="overflow: hidden; padding: 70px 0 60px; margin-top: 40px; border-top: 1px solid #2c2c2c">
+<div class="mq d" style="font-size: 78px; font-weight: 800; text-transform: uppercase; line-height: 1; color: transparent; -webkit-text-stroke: 1.2px #5c5c5c; gap: 48px; white-space: nowrap">
+<span>Mining</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span><span>Oil &amp; gas</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span><span>Water</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span><span>Pulp &amp; paper</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span><span>Renewables</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span><span>Data centers</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span>
+<span>Mining</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span><span>Oil &amp; gas</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span><span>Water</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span><span>Pulp &amp; paper</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span><span>Renewables</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span><span>Data centers</span><span style="color: #8C2131; -webkit-text-stroke: 0">✦</span>
+</div>
+</div>
+</section>
+
+<section id="retrofit" style="background: #8C2131; color: #fff; padding: 90px 0; position: relative; overflow: hidden">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 0 1 340px; display: flex; justify-content: center">
+<img src="assets/be1flex-traseira.png" alt="BE1-FLEX rear terminals" style="width: 100%; max-width: 300px; height: auto; filter: drop-shadow(0 30px 40px rgba(0,0,0,.4))">
+</div>
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 22px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #f3cfd5">Retrofit</div>
+<h2 class="d" style="margin: 0; font-size: 60px; line-height: .95; font-weight: 800; text-transform: uppercase">Fits where your<br>old relay was.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #f6e3e6; max-width: 560px">Retrofit mounting plates put the BE1-FLEX in your existing panel cutout, with plug-in terminal blocks behind it. No new holes, no panel rework, less downtime.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="border: 1px solid rgba(255,255,255,.45); padding: 9px 14px; font-size: 14px; font-weight: 600">Multilin 469</span>
+<span style="border: 1px solid rgba(255,255,255,.45); padding: 9px 14px; font-size: 14px; font-weight: 600">750 / 760</span>
+<span style="border: 1px solid rgba(255,255,255,.45); padding: 9px 14px; font-size: 14px; font-weight: 600">345 / 745</span>
+<span style="border: 1px solid rgba(255,255,255,.45); padding: 9px 14px; font-size: 14px; font-weight: 600">489</span>
+<span style="border: 1px solid rgba(255,255,255,.45); padding: 9px 14px; font-size: 14px; font-weight: 600">735 / 737</span>
+<span style="border: 1px solid rgba(255,255,255,.45); padding: 9px 14px; font-size: 14px; font-weight: 600">GE L1 / L2 cutout</span>
+</div>
+<p style="margin: 0; font-size: 13px; color: #f0c7cd">Plates 9424200073 · 9108551037 · Projection kit 9424226101</p>
+<a class="ghost" href="#quote" style="align-self: flex-start; color: #fff">Check my panel <span aria-hidden="true">→</span></a>
+</div>
+</div>
+</section>
+
+<section id="specs" style="background: #F4F2EF; padding: 100px 0">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<div>
+<div style="font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #8C2131; padding-bottom: 14px">Under the hood</div>
+<h2 class="d" style="margin: 0; font-size: 56px; line-height: .95; font-weight: 800; text-transform: uppercase">Technical overview</h2>
+</div>
+<a class="ghost" href="#quote" style="color: #141414">Download the bulletin (PDF)</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 22px; min-width: 0">
+<div role="tablist" style="display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1.5px solid #d6d1ca">
+<button type="button" role="tab" class="tt" data-i="0" style="background: none; border: 0; border-bottom: 3px solid #8C2131; margin-bottom: -1.5px; padding: 14px 16px; min-height: 48px; font: 700 14px Barlow, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #141414; cursor: pointer">Protection</button>
+<button type="button" role="tab" class="tt" data-i="1" style="background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1.5px; padding: 14px 16px; min-height: 48px; font: 700 14px Barlow, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #6a6a6a; cursor: pointer">Control</button>
+<button type="button" role="tab" class="tt" data-i="2" style="background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1.5px; padding: 14px 16px; min-height: 48px; font: 700 14px Barlow, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #6a6a6a; cursor: pointer">Display</button>
+<button type="button" role="tab" class="tt" data-i="3" style="background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1.5px; padding: 14px 16px; min-height: 48px; font: 700 14px Barlow, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #6a6a6a; cursor: pointer">Reports &amp; security</button>
+<button type="button" role="tab" class="tt" data-i="4" style="background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1.5px; padding: 14px 16px; min-height: 48px; font: 700 14px Barlow, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #6a6a6a; cursor: pointer">Software</button>
+
+</div>
+<div id="tabitems" style="display: flex; flex-direction: column; gap: 0"></div>
+
+<p style="margin: 0; font-size: 13px; color: #7a7a7a">Full ratings, I/O and protocol tables from the BE1-FLEX Bulletin, Rev 13 [to be added].</p>
+</div>
+<a href="#quote" style="flex: 1 1 400px; position: relative; min-height: 330px; border-radius: 4px; overflow: hidden; display: flex; align-items: flex-end; color: #fff; text-decoration: none">
+<img src="assets/field.jpg" alt="Technician at a protection panel" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.8), rgba(0,0,0,.1))"></span>
+<span aria-hidden="true" style="position: absolute; left: 50%; top: 42%; transform: translate(-50%,-50%); width: 76px; height: 76px; border-radius: 50%; background: #8C2131; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+<span style="position: relative; padding: 26px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #f0c7cd">Video · Basler Quickstart</span><span class="d" style="font-size: 28px; font-weight: 700; line-height: 1.05; text-transform: uppercase">Configured for overcurrent protection in about a minute.</span></span>
+</a>
+</div>
+</div>
+</section>
+
+<section style="background: #fff; padding: 100px 0">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 24px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #8C2131">Your Basler partner in Canada</div>
+<p class="d" style="margin: 0; font-size: 44px; line-height: 1.05; font-weight: 700; text-transform: uppercase">Engineers who answer the phone, in your province, before and after the install.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #4a4a4a">Madsen Controls &amp; Engineering is an authorized Basler Electric distributor, with application engineering, commissioning and service from locations across Canada.</p>
+</div>
+<div style="flex: 0 1 380px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px">
+<div><div class="d" style="font-size: 52px; font-weight: 800; line-height: 1; color: #8C2131">[XX]</div><div style="font-size: 15px; color: #5a5a5a; padding-top: 6px">years serving Canadian industry</div></div>
+<div><div class="d" style="font-size: 52px; font-weight: 800; line-height: 1; color: #8C2131">6</div><div style="font-size: 15px; color: #5a5a5a; padding-top: 6px">locations, coast to coast</div></div>
+<div><div class="d" style="font-size: 52px; font-weight: 800; line-height: 1; color: #8C2131">EN · FR</div><div style="font-size: 15px; color: #5a5a5a; padding-top: 6px">support in both languages</div></div>
+<div><img src="assets/logo-basler.png" alt="Basler Electric" style="width: 150px; height: auto; margin-top: 10px"><div style="font-size: 15px; color: #5a5a5a; padding-top: 8px">authorized distributor</div></div>
+</div>
+</div>
+</section>
+
+<section id="quote" style="background: #F4F2EF; padding: 100px 0 110px">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap-reverse; gap: 56px; align-items: stretch">
+<div style="flex: 1 1 500px; display: flex; flex-direction: column; gap: 22px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #8C2131">Local support</div>
+<h2 class="d" style="margin: 0; font-size: 56px; line-height: .95; font-weight: 800; text-transform: uppercase">Coast to coast.</h2>
+<img src="assets/map.png" alt="Map of Canada with Madsen locations" style="width: 100%; max-width: 560px; height: auto; mix-blend-mode: multiply">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 20px; font-size: 15px">
+<div><b>Edmonton</b><br><span style="color: #6a6a6a">Alberta</span></div>
+<div><b>Sarnia</b><br><span style="color: #6a6a6a">Ontario</span></div>
+<div><b>Toronto</b><br><span style="color: #6a6a6a">Ontario</span></div>
+<div><b>Pointe-Claire</b><br><span style="color: #6a6a6a">Québec</span></div>
+<div><b>Dartmouth</b><br><span style="color: #6a6a6a">Nova Scotia</span></div>
+<div><b>Mount Pearl</b><br><span style="color: #6a6a6a">Newfoundland</span></div>
+</div>
+</div>
+<form style="flex: 1 1 480px; background: #141414; color: #fff; padding: 44px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px; border-radius: 4px; box-shadow: 0 30px 60px rgba(20,20,20,.18); border-top: 5px solid #8C2131">
+<div>
+<h2 class="d" style="margin: 0; font-size: 42px; line-height: 1; font-weight: 800; text-transform: uppercase">Request your BE1-FLEX quote</h2>
+<p style="margin: 10px 0 0; font-size: 16px; color: #bdbdbd">Tell us the application. A Madsen engineer replies with configuration and lead time.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 22px">
+<label class="lab">First name *<input class="in" type="text"></label>
+<label class="lab">Last name *<input class="in" type="text"></label>
+<label class="lab">Company *<input class="in" type="text"></label>
+<label class="lab">Email *<input class="in" type="email"></label>
+<label class="lab">Phone<input class="in" type="tel"></label>
+<label class="lab">Province *<select class="in"><option>Select</option><option>Alberta</option><option>Ontario</option><option>Québec</option><option>Other</option></select></label>
+<label class="lab">Application *<select class="in"><option>Select</option><option>Hydro</option><option>Generation</option><option>Utility</option><option>Industry</option><option>Other</option></select></label>
+<label class="lab">Quantity<input class="in" type="number"></label>
+</div>
+<label class="lab">Current relay (brand / model)<input class="in" type="text" placeholder="e.g. Multilin 750"></label>
+<label class="lab">Comments<input class="in" type="text"></label>
+<label style="display: flex; gap: 12px; align-items: flex-start; font-size: 13px; line-height: 1.5; color: #bdbdbd"><input type="checkbox" style="margin-top: 3px; accent-color: #8C2131">I agree to be contacted by Madsen Controls &amp; Engineering about my request. I can unsubscribe at any time.</label>
+<button class="btn" type="button" style="justify-content: center; min-height: 56px; font-size: 16px; border: 0; cursor: pointer">Send my request →</button>
+<p style="margin: 0; font-size: 14px; color: #9a9a9a">Prefer to talk? <a href="#quote" style="color: #fff">sales@madsencontrols.ca</a> · [phone]</p>
+</form>
+</div>
+</section>
+
+<section style="background: #141414; color: #fff; padding: 80px 0; border-bottom: 4px solid #8C2131">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center; justify-content: space-between">
+<h2 class="d" style="margin: 0; font-size: 64px; line-height: .95; font-weight: 800; text-transform: uppercase">Make the switch to <span style="color: #D2475C">BE1-FLEX</span> today</h2>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px">
+<a class="btn" href="#quote">Request a quote</a>
+<a href="#quote" style="color: #fff; font-size: 17px; font-weight: 600">sales@madsencontrols.ca</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #0d0d0d; color: #a9a9a9; padding: 64px 0 100px">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between">
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 16px; max-width: 360px">
+<img src="assets/logo-madsen-white.png" alt="Madsen Controls &amp; Engineering" style="width: 220px; height: auto">
+<p style="margin: 0; font-size: 14px; line-height: 1.55">Controls, engineering and mechanical services. Authorized Basler Electric distributor in Canada.</p>
+<div style="display: flex; gap: 10px; padding-top: 6px">
+<a href="#quote" aria-label="LinkedIn" style="width: 44px; height: 44px; border: 1px solid #3a3a3a; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.33-.03-3.05-1.86-3.05-1.86 0-2.14 1.45-2.14 2.95V21H9z"/></svg></a>
+<a href="#quote" aria-label="YouTube" style="width: 44px; height: 44px; border: 1px solid #3a3a3a; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12z"/></svg></a>
+<a href="#quote" aria-label="Facebook" style="width: 44px; height: 44px; border: 1px solid #3a3a3a; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2h-2.6C11.2 2 10 3.7 10 6.4V8H7.5v3H10v11h4V11h2.7l.4-3z"/></svg></a>
+<a href="#quote" aria-label="Instagram" style="width: 44px; height: 44px; border: 1px solid #3a3a3a; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+</div>
+</div>
+<div style="flex: 2 1 560px; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 22px 36px; font-size: 14px">
+<div><b style="display: block; color: #fff; font-weight: 600">Alberta · Edmonton</b>[phone]</div>
+<div><b style="display: block; color: #fff; font-weight: 600">Ontario · Toronto</b>[phone]</div>
+<div><b style="display: block; color: #fff; font-weight: 600">Ontario · Sarnia</b>[phone]</div>
+<div><b style="display: block; color: #fff; font-weight: 600">Québec · Pointe-Claire</b>[phone]</div>
+<div><b style="display: block; color: #fff; font-weight: 600">Nova Scotia · Dartmouth</b>[phone]</div>
+<div><b style="display: block; color: #fff; font-weight: 600">Newfoundland · Mount Pearl</b>[phone]</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; align-items: center; border-top: 1px solid #2a2a2a; padding-top: 24px; font-size: 13px">
+<span>© 2026 Madsen Controls &amp; Engineering. All rights reserved.</span>
+<span>Basler and BE1-FLEX are trademarks of Basler Electric, a Littelfuse company.</span>
+<div style="display: flex; align-items: center; gap: 18px"><img src="assets/logo-basler-white.png" alt="Basler Electric" style="height: 16px; width: auto"><a href="#quote" style="color: #fff; font-weight: 700; text-decoration: none">EN <span style="color: #777">| FR</span></a></div>
+</div>
+</div>
+</footer>
+
+<div class="mbar" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; padding: 10px 16px; background: rgba(20,20,20,.94); justify-content: center">
+<a class="btn" href="#quote" style="width: 100%; justify-content: center">Request a quote</a>
+</div>
+
+</div>
+<script>
+(function(){
+var bgs=document.querySelectorAll('.bgs'),rl=document.querySelectorAll('.rl'),st=document.querySelectorAll('.st'),a=0,tm;
+function show(i){a=i;bgs.forEach(function(e,k){e.style.opacity=k===i?1:0});
+rl.forEach(function(e,k){e.style.opacity=k===i?1:0;e.style.transform='translateY('+(k===i?0:(k<i?-24:24))+'px)'});
+st.forEach(function(e,k){e.style.color=k===i?'#ffffff':'rgba(255,255,255,.6)';var p=e.querySelector('.pt');p.innerHTML=k===i?'<span style="position:absolute;left:0;top:0;height:2px;background:#fff;animation:prog 6s linear forwards"></span>':''})}
+function start(){clearInterval(tm);tm=setInterval(function(){show((a+1)%bgs.length)},6000)}
+st.forEach(function(e,k){e.addEventListener('click',function(){show(k);start()})});show(0);start();
+var T=[["Generator, motor, feeder, transformer and intertie protection on one platform", "Turn functions on or off per application", "Off-frequency and grid oscillation protection", "High core count configurations for fine-tuned protection"], ["Reconfigurable programmable logic", "Live Logic Metering: see inside the box in real time", "Pinch-to-zoom logic view right on the HMI"], ["Large touchscreen HMI, configured by application", "Home screen with system status at a glance", "Basic and advanced views for operators and engineers"], ["Automatic event reports for faster fault analysis", "Security logs with prioritized access attempts", "Field upgrades for functions and firmware"], ["Configured with BESTCOMSPlus", "Communication protocols per the Integration Manual [to confirm]", "Retrofit plates for Multilin and GE cutouts"]],tt=document.querySelectorAll('.tt'),box=document.getElementById('tabitems');
+function tab(i){tt.forEach(function(e,k){e.style.borderBottomColor=k===i?'#8C2131':'transparent';e.style.color=k===i?'#141414':'#6a6a6a';e.setAttribute('aria-selected',k===i)});
+box.innerHTML=T[i].map(function(x){return '<div style="display:flex;gap:16px;align-items:baseline;padding:6px 0;font-size:17px;line-height:1.5"><span style="width:8px;height:8px;background:#8C2131;flex:none;transform:translateY(-2px)"></span><span>'+x+'</span></div>'}).join('')}
+tt.forEach(function(e,k){e.addEventListener('click',function(){tab(k)})});tab(0);
+})();
+</script>
+</body>
+</html>
